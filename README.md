@@ -21,7 +21,7 @@ This project implements a **fully functional Decentralized Exchange (DEX)** usin
 ## 🏗️ Architecture & Design
 
 ### Contract Structure
-
+  
 The core logic is split into two robust smart contracts:
 
 1.  **`DEX.sol`** (Core Protocol)
